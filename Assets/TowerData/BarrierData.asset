@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec9199578b9b2aa439ff09858c31535d, type: 3}
+  m_Name: BarrierData
+  m_EditorClassIdentifier: Assembly-CSharp::TowerData
+  placeOnPath: 1
+  towerName: Barrier
+  cost: 50
+  description: 'Duration: '
+  icon: {fileID: 8790154677910664958, guid: c8cd17e1266d2ae459e90f4b4db5850e, type: 3}
+  prefab: {fileID: 4272320591533606369, guid: 8e3bd5b23dc5e374eafeb3a64db796db, type: 3}

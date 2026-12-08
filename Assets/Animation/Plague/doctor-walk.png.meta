@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 93cbe60a8c174484998e2cfe2294a082
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8816101285600057599
+    second: doctor-walk_0
+  - first:
+      213: -5260249851455223639
+    second: doctor-walk_1
+  - first:
+      213: 232319125836286719
+    second: doctor-walk_2
+  - first:
+      213: -4739117286282564042
+    second: doctor-walk_3
+  - first:
+      213: -9198873499845302026
+    second: doctor-walk_4
+  - first:
+      213: -1970941323277052228
+    second: doctor-walk_5
+  - first:
+      213: 1210711884784416319
+    second: doctor-walk_6
+  - first:
+      213: -8778600727461813747
+    second: doctor-walk_7
+  - first:
+      213: -6127723860857918663
+    second: doctor-walk_8
+  - first:
+      213: 4248611457244156836
+    second: doctor-walk_9
+  - first:
+      213: 3305890244633331020
+    second: doctor-walk_10
+  - first:
+      213: -7563755162602453013
+    second: doctor-walk_11
+  - first:
+      213: 2757342235055438148
+    second: doctor-walk_12
+  - first:
+      213: 7992772576416335000
+    second: doctor-walk_13
+  - first:
+      213: 248532276108386172
+    second: doctor-walk_14
+  - first:
+      213: -2814500004356589256
+    second: doctor-walk_15
+  - first:
+      213: -2201097420995108532
+    second: doctor-walk_16
+  - first:
+      213: 6308171630643434073
+    second: doctor-walk_17
+  - first:
+      213: 5110431075971750110
+    second: doctor-walk_18
+  - first:
+      213: 520978343852708708
+    second: doctor-walk_19
+  - first:
+      213: 1111859708391184795
+    second: doctor-walk_20
+  - first:
+      213: -3807031514990886661
+    second: doctor-walk_21
+  - first:
+      213: -6059281172427123436
+    second: doctor-walk_22
+  - first:
+      213: 5039727553111371979
+    second: doctor-walk_23
+  - first:
+      213: -6733182287054153214
+    second: doctor-walk_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: doctor-walk_0
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1082
+        width: 104
+        height: 130
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff85e08d865195a70800000000000000
+      internalID: 8816101285600057599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_1
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1082
+        width: 104
+        height: 130
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8c53e41a6dff6b0800000000000000
+      internalID: -5260249851455223639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_2
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 1082
+        width: 102
+        height: 132
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa400a930d593300800000000000000
+      internalID: 232319125836286719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_3
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 1082
+        width: 102
+        height: 132
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ee632efe54b3eb0800000000000000
+      internalID: -4739117286282564042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_4
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 1082
+        width: 98
+        height: 133
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f867f32a49075080800000000000000
+      internalID: -9198873499845302026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_5
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 826
+        width: 95
+        height: 134
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6dee81f4fc5a4e0800000000000000
+      internalID: -1970941323277052228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_6
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 826
+        width: 95
+        height: 134
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f363be96b005dc010800000000000000
+      internalID: 1210711884784416319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_7
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 826
+        width: 90
+        height: 134
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0227ae36252c2680800000000000000
+      internalID: -8778600727461813747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_8
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 826
+        width: 91
+        height: 134
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93be0e75d93f5faa0800000000000000
+      internalID: -6127723860857918663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_9
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 826
+        width: 91
+        height: 133
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a351b93c9916fa30800000000000000
+      internalID: 4248611457244156836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_10
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 569
+        width: 90
+        height: 133
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c458cc189a1e0ed20800000000000000
+      internalID: 3305890244633331020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_11
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 569
+        width: 94
+        height: 132
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7cd0d01c4280790800000000000000
+      internalID: -7563755162602453013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_12
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 569
+        width: 98
+        height: 131
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44939ac572c044620800000000000000
+      internalID: 2757342235055438148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_13
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 569
+        width: 104
+        height: 131
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89487cb8f480cee60800000000000000
+      internalID: 7992772576416335000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_14
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 572
+        width: 104
+        height: 131
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7fd8a0d9c6f27300800000000000000
+      internalID: 248532276108386172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_15
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 313
+        width: 104
+        height: 131
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8397dfb6823e0f8d0800000000000000
+      internalID: -2814500004356589256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_16
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 313
+        width: 99
+        height: 133
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41ee89be812471e0800000000000000
+      internalID: -2201097420995108532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_17
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 313
+        width: 100
+        height: 133
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952d2ba0da02b8750800000000000000
+      internalID: 6308171630643434073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_18
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 314
+        width: 95
+        height: 134
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed8d964ccf5ebe640800000000000000
+      internalID: 5110431075971750110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_19
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 314
+        width: 94
+        height: 134
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46313012b03ea3700800000000000000
+      internalID: 520978343852708708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_20
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 58
+        width: 94
+        height: 134
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b99d9be838e1e6f00800000000000000
+      internalID: 1111859708391184795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_21
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 58
+        width: 94
+        height: 134
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf04044f105ba2bc0800000000000000
+      internalID: -3807031514990886661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_22
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 58
+        width: 97
+        height: 132
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415d44b80eb19eba0800000000000000
+      internalID: -6059281172427123436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_23
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 58
+        width: 98
+        height: 131
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0b3f70285b0f540800000000000000
+      internalID: 5039727553111371979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor-walk_24
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 58
+        width: 103
+        height: 131
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a5f24426eee82a0800000000000000
+      internalID: -6733182287054153214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b1b9e19facdb8b14896be5398e5ec0ba
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      doctor-walk_0: 8816101285600057599
+      doctor-walk_1: -5260249851455223639
+      doctor-walk_10: 3305890244633331020
+      doctor-walk_11: -7563755162602453013
+      doctor-walk_12: 2757342235055438148
+      doctor-walk_13: 7992772576416335000
+      doctor-walk_14: 248532276108386172
+      doctor-walk_15: -2814500004356589256
+      doctor-walk_16: -2201097420995108532
+      doctor-walk_17: 6308171630643434073
+      doctor-walk_18: 5110431075971750110
+      doctor-walk_19: 520978343852708708
+      doctor-walk_2: 232319125836286719
+      doctor-walk_20: 1111859708391184795
+      doctor-walk_21: -3807031514990886661
+      doctor-walk_22: -6059281172427123436
+      doctor-walk_23: 5039727553111371979
+      doctor-walk_24: -6733182287054153214
+      doctor-walk_3: -4739117286282564042
+      doctor-walk_4: -9198873499845302026
+      doctor-walk_5: -1970941323277052228
+      doctor-walk_6: 1210711884784416319
+      doctor-walk_7: -8778600727461813747
+      doctor-walk_8: -6127723860857918663
+      doctor-walk_9: 4248611457244156836
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

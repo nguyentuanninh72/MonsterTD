@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71362a5a165776d47ab4259258b8227a, type: 3}
+  m_Name: Level1
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelName: Level 1
+  startGold: 200
+  startLife: 10
+  availableTowers:
+  - {fileID: 11400000, guid: 224fb41ff5d34af49b565e894fb8049a, type: 2}
+  waves:
+  - name: 
+    maxWaitTime: 3
+    introMode: 0
+    groups:
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 3
+      interval: 1.2
+      delayBefore: 0
+  - name: 
+    maxWaitTime: 15
+    introMode: 0
+    groups:
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 3
+      interval: 1.5
+      delayBefore: 0
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 4
+      interval: 1.5
+      delayBefore: 3.5
+  - name: 
+    maxWaitTime: 15
+    introMode: 0
+    groups:
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 5
+      interval: 1.2
+      delayBefore: 0
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 5
+      interval: 1.2
+      delayBefore: 2.5
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 5
+      interval: 1.2
+      delayBefore: 2.5

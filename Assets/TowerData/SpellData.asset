@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6778d078552973e4d9cd4e51d00dbfd3, type: 3}
+  m_Name: SpellData
+  m_EditorClassIdentifier: Assembly-CSharp::SpellData
+  JetPass:
+    Guid:
+      Data1: 1915698028
+      Data2: 1229164077
+      Data3: -1773790048
+      Data4: 1093570209
+    Path: event:/SFX/jetpass
+  unlockLevel: 4
+  spellName: Airstrike
+  cost: 0
+  cooldown: 75
+  description: 
+  icon: {fileID: 2654429767266677993, guid: 3a4642cad574a2c42b3b1ca8c53eeda6, type: 3}
+  airplanePrefab: {fileID: 4272320591533606369, guid: ba4eda88bc06a5c459af85839039dde5, type: 3}
+  rocketPrefab: {fileID: 4213162079984418019, guid: b5bfe9f51d2d9a1498316ea141966220, type: 3}
+  rocketCount: 3
+  radius: 0.7
+  damage: 60
+  landingSpread: 0

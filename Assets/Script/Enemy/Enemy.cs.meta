@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f6291fc8023e5274598fdb87dda4e235
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - introIcon: {instanceID: 0}
+  - coinSound: {instanceID: 0}
+  - warningAudio: {instanceID: 0}
+  - path: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

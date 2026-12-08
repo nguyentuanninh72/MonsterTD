@@ -1,0 +1,143 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71362a5a165776d47ab4259258b8227a, type: 3}
+  m_Name: Level4
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelName: Level 4
+  startGold: 400
+  startLife: 10
+  availableTowers:
+  - {fileID: 11400000, guid: 224fb41ff5d34af49b565e894fb8049a, type: 2}
+  - {fileID: 11400000, guid: 4a85a04ff1b008747a08fa41780a9786, type: 2}
+  - {fileID: 11400000, guid: a1eb89c890a3edf44a11e4410bc78b80, type: 2}
+  - {fileID: 11400000, guid: 1522ce1a1aa5a0440b7585c3053e63de, type: 2}
+  waves:
+  - name: 
+    maxWaitTime: 3
+    introMode: 0
+    groups:
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 12
+      interval: 1.2
+      delayBefore: 0
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 3a1adf4743908124aacf1fb0d6ea8b52, type: 3}
+      count: 6
+      interval: 1.2
+      delayBefore: 2.5
+  - name: 
+    maxWaitTime: 20
+    introMode: 0
+    groups:
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 3a1adf4743908124aacf1fb0d6ea8b52, type: 3}
+      count: 6
+      interval: 1.2
+      delayBefore: 0
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 12
+      interval: 1.2
+      delayBefore: 2
+  - name: 
+    maxWaitTime: 20
+    introMode: 0
+    groups:
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 3a1adf4743908124aacf1fb0d6ea8b52, type: 3}
+      count: 7
+      interval: 1.2
+      delayBefore: 0
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 6a615961ed68d574fadfcc74518dc191, type: 3}
+      count: 1
+      interval: 1.2
+      delayBefore: 2
+  - name: 
+    maxWaitTime: 20
+    introMode: 0
+    groups:
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 25
+      interval: 1.2
+      delayBefore: 0
+  - name: 
+    maxWaitTime: 15
+    introMode: 0
+    groups: []
+  - name: 
+    maxWaitTime: 15
+    introMode: 0
+    groups:
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 8
+      interval: 1.2
+      delayBefore: 0
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 8
+      interval: 1.2
+      delayBefore: 2
+  - name: 
+    maxWaitTime: 15
+    introMode: 0
+    groups:
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 8
+      interval: 1.2
+      delayBefore: 0
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 8
+      interval: 1.2
+      delayBefore: 2
+  - name: 
+    maxWaitTime: 15
+    introMode: 0
+    groups:
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 8
+      interval: 1.2
+      delayBefore: 0
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 8
+      interval: 1.2
+      delayBefore: 2
+  - name: 
+    maxWaitTime: 15
+    introMode: 0
+    groups:
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 8
+      interval: 1.2
+      delayBefore: 0
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 8
+      interval: 1.2
+      delayBefore: 2
+  - name: 
+    maxWaitTime: 15
+    introMode: 0
+    groups:
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 8
+      interval: 1.2
+      delayBefore: 0
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 8
+      interval: 1.2
+      delayBefore: 2
+  - name: 
+    maxWaitTime: 15
+    introMode: 0
+    groups:
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 8
+      interval: 1.2
+      delayBefore: 0
+    - enemyPrefab: {fileID: 7329197447724162662, guid: 63f43e681ae905144834329e972a8984, type: 3}
+      count: 8
+      interval: 1.2
+      delayBefore: 2

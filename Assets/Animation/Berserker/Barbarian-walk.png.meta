@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 0a7bd8458d47dcd4094dfb9256181981
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5808662378361212834
+    second: Barbarian-walk_0
+  - first:
+      213: 6322332015664443298
+    second: Barbarian-walk_1
+  - first:
+      213: -4339366894665142897
+    second: Barbarian-walk_2
+  - first:
+      213: -4818152712023072834
+    second: Barbarian-walk_3
+  - first:
+      213: -6816237095503941636
+    second: Barbarian-walk_4
+  - first:
+      213: -1419147030462492844
+    second: Barbarian-walk_5
+  - first:
+      213: -7998597197171269995
+    second: Barbarian-walk_6
+  - first:
+      213: -7633337550148670513
+    second: Barbarian-walk_7
+  - first:
+      213: 8465814812002540519
+    second: Barbarian-walk_8
+  - first:
+      213: 6216141147629284298
+    second: Barbarian-walk_9
+  - first:
+      213: 478936171827274075
+    second: Barbarian-walk_10
+  - first:
+      213: 8802863527347345991
+    second: Barbarian-walk_11
+  - first:
+      213: 4414961376749048141
+    second: Barbarian-walk_12
+  - first:
+      213: -3489756952615688221
+    second: Barbarian-walk_13
+  - first:
+      213: 7462264094944650524
+    second: Barbarian-walk_14
+  - first:
+      213: -8005131511272499972
+    second: Barbarian-walk_15
+  - first:
+      213: 5114654161854793464
+    second: Barbarian-walk_16
+  - first:
+      213: -9010130841900143494
+    second: Barbarian-walk_17
+  - first:
+      213: -7037191751087927893
+    second: Barbarian-walk_18
+  - first:
+      213: 4896461800237918396
+    second: Barbarian-walk_19
+  - first:
+      213: 4669620420378479101
+    second: Barbarian-walk_20
+  - first:
+      213: -7396837109211095127
+    second: Barbarian-walk_21
+  - first:
+      213: -3006066596374849490
+    second: Barbarian-walk_22
+  - first:
+      213: -2265800999034897621
+    second: Barbarian-walk_23
+  - first:
+      213: -7980008271407909288
+    second: Barbarian-walk_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Barbarian-walk_0
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1090
+        width: 99
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af456258a38c9050800000000000000
+      internalID: 5808662378361212834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_1
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1091
+        width: 91
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af22c9987f6db750800000000000000
+      internalID: 6322332015664443298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_2
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 1092
+        width: 84
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8de46ddcc877c3c0800000000000000
+      internalID: -4339366894665142897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_3
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 1091
+        width: 82
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf9746d2ab722db0800000000000000
+      internalID: -4818152712023072834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_4
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 1091
+        width: 82
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cffa5a1c97cd761a0800000000000000
+      internalID: -6816237095503941636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_5
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 836
+        width: 82
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f8b357b4d2e4ce0800000000000000
+      internalID: -1419147030462492844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_6
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 835
+        width: 91
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59edb214a364ff090800000000000000
+      internalID: -7998597197171269995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_7
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 834
+        width: 99
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcbecb8f0ffe01690800000000000000
+      internalID: -7633337550148670513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_8
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 835
+        width: 89
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebd6abb7bd9c7570800000000000000
+      internalID: 8465814812002540519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_9
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 834
+        width: 82
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acbe122707b244650800000000000000
+      internalID: 6216141147629284298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_10
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 578
+        width: 82
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51a9d729e585a600800000000000000
+      internalID: 478936171827274075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_11
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 577
+        width: 82
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ad7c11dbd0a2a70800000000000000
+      internalID: 8802863527347345991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_12
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 578
+        width: 87
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41523e0bf7154d30800000000000000
+      internalID: 4414961376749048141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_13
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 578
+        width: 98
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e764e68a84e19fc0800000000000000
+      internalID: -3489756952615688221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_14
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 579
+        width: 88
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15e35758a94f8760800000000000000
+      internalID: 7462264094944650524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_15
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 323
+        width: 82
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf41152bd4f08e090800000000000000
+      internalID: -8005131511272499972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_16
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 323
+        width: 82
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f604529cd6eaf640800000000000000
+      internalID: 5114654161854793464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_17
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 323
+        width: 81
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c20ccacb595f280800000000000000
+      internalID: -9010130841900143494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_18
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 324
+        width: 84
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad4814136fd65e90800000000000000
+      internalID: -7037191751087927893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_19
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 322
+        width: 100
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb86373901ab3f340800000000000000
+      internalID: 4896461800237918396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_20
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 67
+        width: 86
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9c1981803ddc040800000000000000
+      internalID: 4669620420378479101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_21
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 66
+        width: 82
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af9b0cd6d7295990800000000000000
+      internalID: -7396837109211095127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_22
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 66
+        width: 82
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28d8ef7b5e4846d0800000000000000
+      internalID: -3006066596374849490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_23
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 66
+        width: 82
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2bbcc00ff14e80e0800000000000000
+      internalID: -2265800999034897621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barbarian-walk_24
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 66
+        width: 84
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8567d0ec1c0514190800000000000000
+      internalID: -7980008271407909288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Barbarian-walk_0: 5808662378361212834
+      Barbarian-walk_1: 6322332015664443298
+      Barbarian-walk_10: 478936171827274075
+      Barbarian-walk_11: 8802863527347345991
+      Barbarian-walk_12: 4414961376749048141
+      Barbarian-walk_13: -3489756952615688221
+      Barbarian-walk_14: 7462264094944650524
+      Barbarian-walk_15: -8005131511272499972
+      Barbarian-walk_16: 5114654161854793464
+      Barbarian-walk_17: -9010130841900143494
+      Barbarian-walk_18: -7037191751087927893
+      Barbarian-walk_19: 4896461800237918396
+      Barbarian-walk_2: -4339366894665142897
+      Barbarian-walk_20: 4669620420378479101
+      Barbarian-walk_21: -7396837109211095127
+      Barbarian-walk_22: -3006066596374849490
+      Barbarian-walk_23: -2265800999034897621
+      Barbarian-walk_24: -7980008271407909288
+      Barbarian-walk_3: -4818152712023072834
+      Barbarian-walk_4: -6816237095503941636
+      Barbarian-walk_5: -1419147030462492844
+      Barbarian-walk_6: -7998597197171269995
+      Barbarian-walk_7: -7633337550148670513
+      Barbarian-walk_8: 8465814812002540519
+      Barbarian-walk_9: 6216141147629284298
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

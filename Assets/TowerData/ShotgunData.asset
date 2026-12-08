@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec9199578b9b2aa439ff09858c31535d, type: 3}
+  m_Name: ShotgunData
+  m_EditorClassIdentifier: Assembly-CSharp::TowerData
+  placeOnPath: 0
+  towerName: Shotgun
+  cost: 150
+  description: 'Damage: 40
+
+    Attack Speed: Slow'
+  icon: {fileID: 8871331140979550929, guid: 8c856f8acd96f894c9bd6b0d16a5fb3e, type: 3}
+  prefab: {fileID: 4272320591533606369, guid: 3c48d8a87344ed14a9953625906f15fc, type: 3}
